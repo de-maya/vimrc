@@ -1,13 +1,14 @@
 # vimrc
-vim instead of nvim in 2027
+vim instead of nvim in 2027 \
 still kinda unfinished
 
 ## installation
-to install, clone this and Vundle's repo into ~/.vim (assuming you're on linux).
+to install, clone this and Vundle's repo into `~/.vim` (assuming you're on linux).
 ```bash
 git clone https://github.com/arkoide/vimrc.git ~/.vim
 git clone https://github.com/VundleVim/Vundle.vim.git ~/.vim/bundle/Vundle.vim
 ```
+remember to source `~/.vim/vimrc` into `~/.vimrc`
 
 ## included plugins
 https://github.com/... \
