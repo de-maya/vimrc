@@ -10,7 +10,7 @@ git clone https://github.com/VundleVim/Vundle.vim.git ~/.vim/bundle/Vundle.vim
 ```
 
 ## included plugins
-https://github.com/...\
+https://github.com/... \
 VundleVim/Vundle.vim - managing plugins\
 jacoborus/tender.vim - colorscheme\
 vim-airline/vim-airline - status/tab line\
