@@ -19,7 +19,6 @@ jiangmiao/auto-pairs - automatically adds bracket pairs\
 vim-polyglot/vim-polyglot - includes a bunch of programming languages\
 honza/vim-snippets - adds snippets\
 Shougo/vimfiler.vim - adds a file explorer inside vim\
-preservim/vim-indent-guides - adds indent guides, but im prob gonna remove this\
 tpope/vim-fugitive - adds git support\
 dense-analysis/ale - adds LSP support\
 ryanoasis/vim-devicons - adds icons, requires a patched font with icons\
